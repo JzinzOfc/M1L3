@@ -24,7 +24,7 @@ async def on_message(message):
     if message.author == client.user:
         return
     if message.content.startswith('$hello'):
-        await message.channel.send("Hello!")
+        await message.channel.send(f"Olá, {message.author.display_name}!")
     elif message.content.startswith('$bye'):
         await message.channel.send("\U0001f642")
     elif message.content.startswith('$password'):
